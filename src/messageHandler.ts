@@ -41,24 +41,24 @@ type Timer = {
 };
 
 const timers = [
-  {
-    title: 'Summon',
-    cooldown: 30,
-    premiumCooldown: 15,
-    timerMessage: '</summon:1301277778385174601>',
-    timerInformation:
-      'Automatically triggered by summon\n Turn this off in the /user settings command',
-    setting: SettingsTypes.AUTOMATIC_SUMMON_TIMERS,
-  },
-  {
-    title: 'Gala Summon',
-    cooldown: 60,
-    premiumCooldown: 30,
-    timerMessage: '</event summon:1531824046507950310>',
-    timerInformation:
-      'Automatically triggered by event summon\n Turn this off in the /user settings command',
-    setting: SettingsTypes.AUTOMATIC_EVENT_TIMERS,
-  },
+  // {
+  //   title: 'Summon',
+  //   cooldown: 30,
+  //   premiumCooldown: 15,
+  //   timerMessage: '</summon:1301277778385174601>',
+  //   timerInformation:
+  //     'Automatically triggered by summon\n Turn this off in the /user settings command',
+  //   setting: SettingsTypes.AUTOMATIC_SUMMON_TIMERS,
+  // },
+  // {
+  //   title: 'Gala Summon',
+  //   cooldown: 60,
+  //   premiumCooldown: 30,
+  //   timerMessage: '</event summon:1531824046507950310>',
+  //   timerInformation:
+  //     'Automatically triggered by event summon\n Turn this off in the /user settings command',
+  //   setting: SettingsTypes.AUTOMATIC_EVENT_TIMERS,
+  // },
 ] as Timer[];
 
 export const handleMessage = async (
